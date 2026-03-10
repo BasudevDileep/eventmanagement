@@ -1,0 +1,21 @@
+<div class="login-container">
+  <mat-card class="login-card">
+    <mat-card-header>
+      <mat-card-title>Login</mat-card-title>
+      <mat-card-subtitle>Please log in to book events.</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+      <form (ngSubmit)="onLogin()" #loginForm="ngForm" class="login-form">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Username</mat-label>
+          <input matInput name="username" [(ngModel)]="username" required minlength="3" placeholder="Enter any name">
+          <mat-icon matPrefix>person</mat-icon>
+          <mat-error>Username is required (min 3 chars)</mat-error>
+        </mat-form-field>
+        <button mat-raised-button color="primary" type="submit" [disabled]="loginForm.invalid" class="submit-btn">
+          Login
+        </button>
+      </form>
+    </mat-card-content>
+  </mat-card>
+</div>

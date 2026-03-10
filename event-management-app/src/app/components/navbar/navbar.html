@@ -1,0 +1,19 @@
+<mat-toolbar color="primary">
+  <span routerLink="/">EventMaster</span>
+  <span class="spacer"></span>
+  <button mat-button routerLink="/events" routerLinkActive="active">Browse Events</button>
+  <button mat-button routerLink="/bookings" routerLinkActive="active">My Bookings</button>
+  <button mat-button routerLink="/contact" routerLinkActive="active">Contact Us</button>
+  <span *ngIf="authService.getAuthState() | async; else loginBtn">
+    <button mat-button (click)="logout()">
+      <mat-icon>logout</mat-icon>
+      Logout ({{authService.getUserName()}})
+    </button>
+  </span>
+  <ng-template #loginBtn>
+    <button mat-button routerLink="/login" routerLinkActive="active">
+      <mat-icon>login</mat-icon>
+      Login
+    </button>
+  </ng-template>
+</mat-toolbar>

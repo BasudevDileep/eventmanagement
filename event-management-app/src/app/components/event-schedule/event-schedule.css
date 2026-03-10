@@ -1,0 +1,25 @@
+.schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.session {
+  display: flex;
+  gap: 24px;
+}
+
+.time {
+  font-weight: bold;
+  color: #3f51b5;
+  min-width: 80px;
+}
+
+.session-info h4 {
+  margin: 0 0 4px 0;
+}
+
+.session-info p {
+  margin: 0;
+  color: #666;
+}

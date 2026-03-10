@@ -1,0 +1,63 @@
+<div *ngIf="event$ | async as event; else loading" class="detail-container">
+  <button mat-button routerLink="/events">
+    <mat-icon>arrow_back</mat-icon> Back to Events
+  </button>
+
+  <mat-card class="detail-card">
+    <div class="gallery">
+      <img [src]="event.imageUrl" [alt]="event.title" class="main-image">
+      <div class="thumbnail-grid" *ngIf="event.images && event.images.length > 0">
+        <img *ngFor="let img of event.images" [src]="img" [alt]="event.title" class="thumbnail" (click)="event.imageUrl = img">
+      </div>
+    </div>
+    <mat-card-header>
+      <mat-card-title>{{event.title}}</mat-card-title>
+      <mat-card-subtitle>{{event.category}} | {{event.date | date:'fullDate'}}</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+      <div class="info-grid">
+        <div class="info-item">
+          <mat-icon>location_on</mat-icon>
+          <span>{{event.location}}</span>
+        </div>
+        <div class="info-item">
+          <mat-icon>payments</mat-icon>
+          <span>{{event.price | currency}}</span>
+        </div>
+        <div class="info-item">
+          <mat-icon>confirmation_number</mat-icon>
+          <span>{{event.availableTickets}} tickets available</span>
+        </div>
+      </div>
+      <div class="description">
+        <h3>About this event</h3>
+        <p>{{event.description}}</p>
+      </div>
+
+      <nav mat-tab-nav-bar [tabPanel]="tabPanel">
+        <a mat-tab-link [routerLink]="['schedule']" routerLinkActive #rla1="routerLinkActive" [active]="rla1.isActive">
+          Schedule
+        </a>
+        <a mat-tab-link [routerLink]="['speakers']" routerLinkActive #rla2="routerLinkActive" [active]="rla2.isActive">
+          Speakers
+        </a>
+      </nav>
+      <mat-tab-nav-panel #tabPanel>
+        <div class="child-content">
+          <router-outlet></router-outlet>
+        </div>
+      </mat-tab-nav-panel>
+    </mat-card-content>
+    <mat-card-actions align="end">
+      <button mat-raised-button color="primary" [disabled]="event.availableTickets === 0" (click)="openBookingForm(event)">
+        {{event.availableTickets > 0 ? 'Book Tickets Now' : 'Sold Out'}}
+      </button>
+    </mat-card-actions>
+  </mat-card>
+</div>
+
+<ng-template #loading>
+  <div class="loading-container">
+    <p>Loading event details...</p>
+  </div>
+</ng-template>

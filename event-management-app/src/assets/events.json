@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "title": "Tech Conference 2026",
+    "description": "Annual tech conference featuring latest in AI and Web Development.",
+    "category": "Technology",
+    "date": "2026-05-15T09:00:00Z",
+    "location": "San Francisco, CA",
+    "price": 299,
+    "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1540575861501-7ad05823875a?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 500,
+    "isFeatured": true
+  },
+  {
+    "id": 2,
+    "title": "Music Festival: Rock the City",
+    "description": "Join us for a day of rock music from top bands.",
+    "category": "Music",
+    "date": "2026-06-20T14:00:00Z",
+    "location": "New York, NY",
+    "price": 89,
+    "imageUrl": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1459749411177-042180ce673b?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1514525253361-bee24387052b?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1493225255756-d9584f8606e9?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 0,
+    "isFeatured": false
+  },
+  {
+    "id": 3,
+    "title": "Global Food Festival",
+    "description": "Experience cuisines from around the world.",
+    "category": "Food",
+    "date": "2026-07-10T11:00:00Z",
+    "location": "Chicago, IL",
+    "price": 45,
+    "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 1000,
+    "isFeatured": true
+  },
+  {
+    "id": 4,
+    "title": "Digital Art Exhibition",
+    "description": "A showcase of innovative digital and NFT art.",
+    "category": "Art",
+    "date": "2026-08-05T10:00:00Z",
+    "location": "Austin, TX",
+    "price": 25,
+    "imageUrl": "https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 200,
+    "isFeatured": false
+  },
+  {
+    "id": 5,
+    "title": "Yoga & Mindfulness Retreat",
+    "description": "Reconnect with yourself in this immersive weekend workshop.",
+    "category": "Wellness",
+    "date": "2026-09-12T08:00:00Z",
+    "location": "Boulder, CO",
+    "price": 150,
+    "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1510894347713-fc3ad6cb0322?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 50,
+    "isFeatured": false
+  },
+  {
+    "id": 6,
+    "title": "Stand-up Comedy Night",
+    "description": "A night of laughter with the best local comedians.",
+    "category": "Entertainment",
+    "date": "2026-05-22T20:00:00Z",
+    "location": "Seattle, WA",
+    "price": 30,
+    "imageUrl": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1485579149621-3123dd979885?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 120,
+    "isFeatured": true
+  },
+  {
+    "id": 7,
+    "title": "Startup Pitch Day",
+    "description": "Watch rising startups pitch to top-tier investors.",
+    "category": "Business",
+    "date": "2026-10-15T10:00:00Z",
+    "location": "Palo Alto, CA",
+    "price": 0,
+    "imageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1475721027785-f74dea99464e?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 300,
+    "isFeatured": false
+  },
+  {
+    "id": 8,
+    "title": "Photography Masterclass",
+    "description": "Learn professional landscape photography techniques.",
+    "category": "Art",
+    "date": "2026-11-02T09:30:00Z",
+    "location": "Portland, OR",
+    "price": 199,
+    "imageUrl": "https://images.unsplash.com/photo-1452784444945-3f422708fe5e?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1472393365320-dc77e9abe70a?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 15,
+    "isFeatured": true
+  },
+  {
+    "id": 9,
+    "title": "City Marathon 2026",
+    "description": "The biggest running event of the year through the heart of the city.",
+    "category": "Sports",
+    "date": "2026-10-05T07:00:00Z",
+    "location": "Boston, MA",
+    "price": 65,
+    "imageUrl": "https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1461896756913-647f670f40d6?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1486739985386-d4fae04ca6f7?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 2000,
+    "isFeatured": true
+  },
+  {
+    "id": 10,
+    "title": "Vineyard Wine Tasting",
+    "description": "An afternoon of fine wines and gourmet pairings at the valley vineyard.",
+    "category": "Food",
+    "date": "2026-09-25T13:00:00Z",
+    "location": "Napa Valley, CA",
+    "price": 120,
+    "imageUrl": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1506377247377-2a5b3b0ca3ef?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1528823331182-d7164bb82729?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 40,
+    "isFeatured": false
+  },
+  {
+    "id": 11,
+    "title": "National Science Day",
+    "description": "Discover groundbreaking student projects and scientific innovations.",
+    "category": "Education",
+    "date": "2026-11-14T09:00:00Z",
+    "location": "Washington, D.C.",
+    "price": 0,
+    "imageUrl": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1564325724739-bae0bd08bc62?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 1500,
+    "isFeatured": false
+  },
+  {
+    "id": 12,
+    "title": "Shakespeare in the Park",
+    "description": "A live outdoor performance of 'A Midsummer Night's Dream'.",
+    "category": "Entertainment",
+    "date": "2026-07-20T19:30:00Z",
+    "location": "Central Park, NY",
+    "price": 0,
+    "imageUrl": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&q=80&w=400",
+    "images": [
+      "https://images.unsplash.com/photo-1503095396549-807759c4bc0d?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&q=80&w=400",
+      "https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&q=80&w=400"
+    ],
+    "availableTickets": 300,
+    "isFeatured": true
+  }
+]

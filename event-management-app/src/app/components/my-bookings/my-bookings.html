@@ -1,0 +1,66 @@
+<div class="bookings-container">
+  <h1>My Bookings</h1>
+
+  <div *ngIf="(bookings$ | async) as bookings; else loading">
+    <div *ngIf="bookings.length > 0; else noBookings">
+      <div class="table-responsive">
+        <table mat-table [dataSource]="bookings" class="mat-elevation-z8">
+          
+          <ng-container matColumnDef="bookingDate">
+            <th mat-header-cell *matHeaderCellDef> Date </th>
+            <td mat-cell *matCellDef="let booking"> {{booking.bookingDate | date:'medium'}} </td>
+          </ng-container>
+
+          <ng-container matColumnDef="eventTitle">
+            <th mat-header-cell *matHeaderCellDef> Event </th>
+            <td mat-cell *matCellDef="let booking"> {{booking.eventTitle}} </td>
+          </ng-container>
+
+          <ng-container matColumnDef="userName">
+            <th mat-header-cell *matHeaderCellDef> Name </th>
+            <td mat-cell *matCellDef="let booking"> {{booking.userName}} </td>
+          </ng-container>
+
+          <ng-container matColumnDef="userPhone">
+            <th mat-header-cell *matHeaderCellDef> Phone </th>
+            <td mat-cell *matCellDef="let booking"> {{booking.userPhone}} </td>
+          </ng-container>
+
+          <ng-container matColumnDef="ticketCount">
+            <th mat-header-cell *matHeaderCellDef> Tickets </th>
+            <td mat-cell *matCellDef="let booking"> {{booking.ticketCount}} </td>
+          </ng-container>
+
+          <ng-container matColumnDef="totalPrice">
+            <th mat-header-cell *matHeaderCellDef> Total Price </th>
+            <td mat-cell *matCellDef="let booking"> {{booking.totalPrice | currency}} </td>
+          </ng-container>
+
+          <ng-container matColumnDef="actions">
+            <th mat-header-cell *matHeaderCellDef> Actions </th>
+            <td mat-cell *matCellDef="let booking">
+              <button mat-icon-button color="warn" (click)="cancelBooking(booking.id)" title="Cancel Booking">
+                <mat-icon>cancel</mat-icon>
+              </button>
+            </td>
+          </ng-container>
+
+          <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+          <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <ng-template #noBookings>
+    <div class="empty-state">
+      <mat-icon>event_busy</mat-icon>
+      <p>You haven't booked any events yet.</p>
+      <button mat-raised-button color="primary" routerLink="/events">Browse Events</button>
+    </div>
+  </ng-template>
+
+  <ng-template #loading>
+    <p>Loading your bookings...</p>
+  </ng-template>
+</div>

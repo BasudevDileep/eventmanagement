@@ -1,0 +1,53 @@
+<div class="header">
+  <h1>Browse Events</h1>
+  <div class="filters">
+    <mat-form-field appearance="outline">
+      <mat-label>Search Events</mat-label>
+      <input matInput [(ngModel)]="searchTerm" placeholder="Search by title or description">
+      <mat-icon matSuffix>search</mat-icon>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Category</mat-label>
+      <mat-select [(ngModel)]="selectedCategory">
+        <mat-option *ngFor="let cat of categories$ | async" [value]="cat">
+          {{cat}}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+  </div>
+</div>
+
+<div class="event-grid">
+  <mat-card class="event-card" *ngFor="let event of (events$ | async) | eventFilter:searchTerm:selectedCategory"
+    [appHighlightEvent]="event.availableTickets === 0 ? 'sold-out' : (event.isFeatured ? 'featured' : undefined)">
+    <img mat-card-image [src]="event.imageUrl" [alt]="event.title">
+    <mat-card-header>
+      <div mat-card-avatar class="event-header-image">
+        <mat-icon>{{event.category === 'Technology' ? 'computer' : event.category === 'Music' ? 'music_note' : 'event'}}</mat-icon>
+      </div>
+      <mat-card-title>{{event.title}}</mat-card-title>
+      <mat-card-subtitle>{{event.date | date:'mediumDate'}} | {{event.location}}</mat-card-subtitle>
+      <mat-chip *ngIf="event.isFeatured" class="featured-chip" color="accent" selected>Featured</mat-chip>
+    </mat-card-header>
+    <mat-card-content>
+      <p class="description">{{event.description}}</p>
+      <div class="event-footer">
+        <span class="price">{{event.price | currency}}</span>
+        <mat-chip-set>
+          <mat-chip [color]="event.availableTickets > 0 ? 'accent' : 'warn'" selected>
+            {{event.availableTickets > 0 ? (event.availableTickets + ' tickets left') : 'Sold Out'}}
+          </mat-chip>
+        </mat-chip-set>
+      </div>
+    </mat-card-content>
+    <mat-card-actions align="end">
+      <button mat-raised-button color="primary" [routerLink]="['/event', event.id]">View Details</button>
+    </mat-card-actions>
+  </mat-card>
+</div>
+
+<div *ngIf="((events$ | async) | eventFilter:searchTerm:selectedCategory)?.length === 0" class="no-results">
+  <mat-icon>sentiment_dissatisfied</mat-icon>
+  <p>No events found matching your criteria.</p>
+</div>

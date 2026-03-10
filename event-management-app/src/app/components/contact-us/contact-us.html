@@ -1,0 +1,42 @@
+``<div class="contact-container">
+  <mat-card class="contact-card">
+    <mat-card-header>
+      <mat-card-title>Contact Us</mat-card-title>
+      <mat-card-subtitle>Have questions? Reach out to our support team.</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+      <form #contactForm="ngForm" (ngSubmit)="contactForm.form.valid && onSubmit()" novalidate class="contact-form">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Your Name</mat-label>
+          <input matInput name="name" [(ngModel)]="contactData.name" #name="ngModel" required minlength="3">
+          <mat-icon matPrefix>person</mat-icon>
+          <mat-error *ngIf="name.invalid && (name.dirty || name.touched)">
+            Name is required (at least 3 characters).
+          </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Email</mat-label>
+          <input matInput name="email" [(ngModel)]="contactData.email" #email="ngModel" required email type="email">
+          <mat-icon matPrefix>email</mat-icon>
+          <mat-error *ngIf="email.invalid && (email.dirty || email.touched)">
+            Please enter a valid email.
+          </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Message</mat-label>
+          <textarea matInput name="message" [(ngModel)]="contactData.message" #message="ngModel" required rows="5"></textarea>
+          <mat-icon matPrefix>message</mat-icon>
+          <mat-error *ngIf="message.invalid && (message.dirty || message.touched)">
+            Message is required.
+          </mat-error>
+        </mat-form-field>
+
+        <button mat-raised-button color="primary" type="submit" [disabled]="contactForm.form.invalid" class="submit-btn">
+          Send Message
+        </button>
+      </form>
+    </mat-card-content>
+  </mat-card>
+</div>
